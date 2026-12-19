@@ -7,6 +7,13 @@ memories contradict each other, it says so instead of picking one.
 [![CI](https://github.com/SebaWag/hermes-samskara/actions/workflows/ci.yml/badge.svg)](https://github.com/SebaWag/hermes-samskara/actions/workflows/ci.yml)
 ![tests](https://img.shields.io/badge/tests-136%20offline-brightgreen)
 ![deps](https://img.shields.io/badge/python%20deps-0-blue)
+[![Hermes plugin catalog](https://img.shields.io/badge/Hermes%20plugin%20catalog-merged-brightgreen)](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/samskara.yaml)
+
+> **Status — merged into the Hermes plugin catalog.**
+> [NousResearch/hermes-agent#149823](https://github.com/NousResearch/hermes-agent/pull/149823) was merged on **2026-11-09** by @teknium1
+> (merge commit `3cfeaa64`). The catalog pins **v0.3.1 @ `d807e87`**, so a catalog install resolves
+> to the commit that passed review — not to whatever `main` happens to point at.
+> Entry: [`plugin-catalog/samskara.yaml`](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/samskara.yaml) · `tier: community` · `category: memory`
 
 > **Samskara** (Sanskrit: *saṃskāra*) — the latent impression an experience leaves
 > behind, which shapes what happens next.
@@ -157,6 +164,8 @@ export SAMSKARA_ENDPOINT=http://127.0.0.1:1234/sparql
 ---
 
 ## Install
+
+Samskara ships in the Hermes plugin catalog (`tier: community`, `category: memory`). The catalog entry pins this repo at **v0.3.1 @ `d807e87`**, so the reviewed commit is what gets installed. Same plugin by direct reference:
 
 ```bash
 hermes plugins install SebaWag/hermes-samskara
